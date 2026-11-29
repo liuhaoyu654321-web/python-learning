@@ -1,0 +1,18 @@
+{
+  "feeds": [
+    {"name": "量子位", "url": "https://www.qbitai.com/feed"},
+    {"name": "少数派", "url": "https://sspai.com/feed"},
+    {"name": "Hacker News", "url": "https://hnrss.org/newest?points=150"},
+    {"name": "Simon Willison", "url": "https://simonwillison.net/atom/everything/"}
+  ],
+  "github_query": "topic:llm language:python stars:>300",
+  "keywords": {
+    "Agent/RAG": ["agent", "智能体", "rag", "知识库", "mcp", "function call", "tool use", "向量"],
+    "自动化/办公": ["飞书", "企微", "企业微信", "钉钉", "n8n", "dify", "coze", "自动化", "workflow", "工作流", "rpa"],
+    "AI编程": ["claude code", "cursor", "codex", "vibe coding", "copilot", "ai 编程", "coding agent"],
+    "大模型动态": ["deepseek", "qwen", "通义", "kimi", "gpt", "claude", "gemini", "大模型", "llm", "开源模型"],
+    "求职/行业": ["招聘", "岗位", "裁员", "融资", "落地", "企业级"]
+  },
+  "per_source": 15,
+  "report_top": 15
+}

@@ -45,7 +45,13 @@ def format_menu_lines(names):
     - format_menu_lines([]) -> []
     """
     # TODO: 请在这里补全代码（约 5 行，写完删掉下面的 pass）
-    pass
+    result = []
+    for i in range(len(names)):
+        result.append(f"{i + 1}. {names[i]}")
+    return result    
+
+
+
 
 
 # 🔴 题 3（约 5 行）：计算相邻两天的花销差值（后一天 - 前一天）
@@ -63,7 +69,10 @@ def calc_daily_diffs(costs):
     - calc_daily_diffs([]) -> []
     """
     # TODO: 请在这里补全代码（约 5 行，写完删掉下面的 pass）
-    pass
+    diffs = []
+    for i in range(len(costs) - 1):
+        diffs.append(costs[i+1] - costs[i])
+    return diffs    
 
 
 # 🔴 题 4（约 8~9 行）：综合题——清洗列表空项 + 找出连续两天重复吃的店名
@@ -82,7 +91,15 @@ def find_repeated_neighbors(raw_records):
     - 期望返回：["拉面", "饺子"]
     """
     # TODO: 请在这里补全代码（约 8~9 行，写完删掉下面的 pass）
-    pass
+    clean = []
+    for r in raw_records:
+        if r.strip():
+            clean.append(r.strip())
+    repeated = []
+    for i in range(len(clean) - 1):
+        if clean[i] == clean[i+ 1]:
+          repeated.append(clean[i])
+    return repeated      
 
 
 # --- 下方是自动测试外壳，不用修改 ---
