@@ -38,10 +38,10 @@ import json
 #   9      return totals
 #
 # 作答：
-# 错误 1：
-# 错误 2：
-# 错误 3：
-# 错误 4：
+# 错误 1：32，直接删掉.split(),for log in raw_logs：
+# 错误 2：33，tag = log["tag"].strip()
+# 错误 3：35,totals[tag] = totals.get(tag, 0) + log["mins"]
+# 错误 4：open(filepath, encoding="utf-8") 漏了写入模式 "w"
 # ====================================================================
 
 
@@ -62,9 +62,9 @@ import json
 # - pick_dish(["宫保鸡丁", "鱼香肉丝", "麻婆豆腐"], "abc")   -> None
 # ====================================================================
 def pick_dish(menu, raw_choice):
-    choice = raw_choice.strip() or 1
-    if choice.isdigit and 1 <= int(choice) <= len(menu):
-        return menu[int(choice)]
+    choice = raw_choice.strip() or "1"
+    if choice.isdigit() and 1 <= int(choice) <= len(menu):
+        return menu[int(choice) - 1]
     return None
 
 
@@ -84,7 +84,13 @@ def pick_dish(menu, raw_choice):
 # ====================================================================
 def remove_song_by_num(playlist, raw_num):
     # TODO: 请在此作答
-    pass
+   num = raw_num.strip()
+   if num.isdigit() and 1 <= int(num) <= len(playlist):
+        return playlist.pop(int(num) -1)
+   return None     
+
+
+
 
 
 # ====================================================================
@@ -102,7 +108,10 @@ def remove_song_by_num(playlist, raw_num):
 # ====================================================================
 def format_score_board(names, scores):
     # TODO: 请在此作答
-    pass
+    board = []
+    for i in range(len(names)):
+        board.append(f"{i + 1}. {names[i]}: {scores[i]}分")
+    return board    
 
 
 # ====================================================================
@@ -119,7 +128,11 @@ def format_score_board(names, scores):
 # ====================================================================
 def count_temp_rises(temps):
     # TODO: 请在此作答
-    pass
+    count = 0
+    for i in range(len(temps) - 1):
+        if temps[i + 1] > temps[i]:
+            count += 1
+    return count        
 
 
 # ====================================================================
@@ -141,7 +154,13 @@ def count_temp_rises(temps):
 # ====================================================================
 def count_hot_tags(shops, min_rating):
     # TODO: 请在此作答
-    pass
+    hot = {}
+    for shop in shops:
+        if shop["rating"] >= min_rating:
+            hot_tags = shop["tags"]
+            for hot_tag in hot_tags:
+                hot[hot_tag] = hot.get(hot_tag,0) + 1
+    return hot
 
 
 # ====================================================================
@@ -171,4 +190,16 @@ def count_hot_tags(shops, min_rating):
 # ====================================================================
 def build_and_save_report(records, min_amount, filepath):
     # TODO: 请在此作答
-    pass
+    total  = 0
+    summary = {}
+    for record in records:
+        s = record["category"].strip()
+        if s and record["amount"] >= min_amount:
+            summary[s] = summary.get(s,0) + record["amount"]
+            total += record["amount"]
+    report ={"total": total, "by_category": summary}
+    with open(filepath,"w",encoding="utf-8")as f:
+        json.dump(report,f,ensure_ascii=False,indent = 2)   
+    return report    
+
+
