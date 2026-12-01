@@ -30,7 +30,7 @@ import json
 #   1  def save_item_counts(raw_items, filepath):
 #   2      counts = {}
 #   3      for item in raw_items.split("\n"):
-#   4          name = item.strip
+#   4          name = intem.strip
 #   5          if name:
 #   6              counts[name] = counts.get(name, 0) + 1
 #   7      with open(filepath, encoding="utf-8") as f:
@@ -38,9 +38,9 @@ import json
 #   9      return counts
 #
 # 作答：
-# 错误 1：
-# 错误 2：
-# 错误 3：
+# 错误 1：32,for item in raw_items:
+# 错误 2：33 name = intem.strip()
+# 错误 3：36,with open(filepath,"w" ,encoding="utf-8") as f:
 # ====================================================================
 
 
@@ -61,7 +61,10 @@ import json
 # ====================================================================
 def finish_task_by_num(tasks, raw_num):
     # TODO: 请在此作答
-    pass
+    num = raw_num.strip()
+    if num.isdigit() and 1 <= int(num) <= len(tasks):
+      return tasks.pop(int(num) -1)
+    return None  
 
 
 # ====================================================================
@@ -89,4 +92,15 @@ def finish_task_by_num(tasks, raw_num):
 # ====================================================================
 def save_study_summary(logs, min_mins, filepath):
     # TODO: 请在此作答
-    pass
+  total_mins = 0
+  by_topic = {}
+  for log in logs:
+    topics = log["topic"].strip()
+    if topics and log["mins"] >= min_mins:
+      by_topic[topics] = by_topic.get(topics,0) + log["mins"]
+      total_mins += log["mins"]
+  report = {"total_mins": total_mins, "by_topic": by_topic}    
+  with open(filepath,"w",encoding="utf-8")as f:
+    json.dump(report,f,ensure_ascii= False, indent= 2)
+  return report  
+      
