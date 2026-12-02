@@ -22,9 +22,9 @@ def init_study_db(db_path):
     conn = sqlite3.connect(db_path)
     conn.execute("""
     create TABLE IF NOT EXISTS study_logs(
-       id INTEGER PRIMARY KEY AUTOINCREMENT
-       date TEXT
-       topic TEXT
+       id INTEGER PRIMARY KEY AUTOINCREMENT,
+       date TEXT,
+       topic TEXT,
        mins INTEGER)
        """)
     conn.commit()
