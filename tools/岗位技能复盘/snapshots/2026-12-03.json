@@ -1,0 +1,1702 @@
+{
+ "date": "2026-12-03",
+ "run_id": 28,
+ "run_at": "2026-12-03T12:39:20",
+ "rules_version": "2026-11-25",
+ "counts": {
+  "total": 3736,
+  "ab": 2011,
+  "ab_jds": 428,
+  "ab_jds_zhilian": 414,
+  "ab_jds_boss": 14,
+  "c": 64,
+  "d": 1661
+ },
+ "thresholds": {
+  "min_jds": 5,
+  "min_companies": 3,
+  "shift_pp": 5.0
+ },
+ "skills": {
+  "Python": {
+   "group": "编程与数据底座",
+   "jds": 193,
+   "companies": 160,
+   "share": 45.1,
+   "delta": -0.3,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "SQL / 关系数据库": {
+   "group": "编程与数据底座",
+   "jds": 129,
+   "companies": 117,
+   "share": 30.1,
+   "delta": -0.6,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "MySQL": {
+   "group": "编程与数据底座",
+   "jds": 61,
+   "companies": 54,
+   "share": 14.3,
+   "delta": 0.0,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "PostgreSQL": {
+   "group": "编程与数据底座",
+   "jds": 21,
+   "companies": 20,
+   "share": 4.9,
+   "delta": -0.8,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "SQLite": {
+   "group": "编程与数据底座",
+   "jds": 0,
+   "companies": 0,
+   "share": 0.0,
+   "delta": 0.0,
+   "meets": false,
+   "confirmed": false,
+   "shift_confirmed": false
+  },
+  "Redis / 缓存": {
+   "group": "编程与数据底座",
+   "jds": 33,
+   "companies": 29,
+   "share": 7.7,
+   "delta": -0.4,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "HTTP / REST API / JSON": {
+   "group": "编程与数据底座",
+   "jds": 157,
+   "companies": 136,
+   "share": 36.7,
+   "delta": -1.5,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "FastAPI": {
+   "group": "编程与数据底座",
+   "jds": 31,
+   "companies": 30,
+   "share": 7.2,
+   "delta": -0.6,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "Flask / Django": {
+   "group": "编程与数据底座",
+   "jds": 17,
+   "companies": 17,
+   "share": 4.0,
+   "delta": -0.5,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "Java / Go / Node.js": {
+   "group": "编程与数据底座",
+   "jds": 91,
+   "companies": 73,
+   "share": 21.3,
+   "delta": -2.6,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "前端基础 (HTML/JS/Vue/React)": {
+   "group": "编程与数据底座",
+   "jds": 50,
+   "companies": 47,
+   "share": 11.7,
+   "delta": -0.2,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "Git 版本控制": {
+   "group": "编程与数据底座",
+   "jds": 24,
+   "companies": 24,
+   "share": 5.6,
+   "delta": -0.4,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "自动化脚本 / 爬虫 / 数据处理": {
+   "group": "编程与数据底座",
+   "jds": 95,
+   "companies": 86,
+   "share": 22.2,
+   "delta": 0.4,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "Excel / 数据报表": {
+   "group": "编程与数据底座",
+   "jds": 40,
+   "companies": 38,
+   "share": 9.3,
+   "delta": 1.2,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "Postman / 接口调试": {
+   "group": "编程与数据底座",
+   "jds": 17,
+   "companies": 15,
+   "share": 4.0,
+   "delta": 0.1,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "Agent / 智能体": {
+   "group": "AI应用与Agent核心",
+   "jds": 197,
+   "companies": 168,
+   "share": 46.0,
+   "delta": -4.4,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "大模型 / LLM API 调用": {
+   "group": "AI应用与Agent核心",
+   "jds": 183,
+   "companies": 153,
+   "share": 42.8,
+   "delta": -2.3,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "Prompt 工程 / 提示词": {
+   "group": "AI应用与Agent核心",
+   "jds": 116,
+   "companies": 106,
+   "share": 27.1,
+   "delta": -1.6,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "RAG / 知识库 / 向量检索": {
+   "group": "AI应用与Agent核心",
+   "jds": 166,
+   "companies": 147,
+   "share": 38.8,
+   "delta": -1.8,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "向量数据库 (Milvus/PGVector/Chroma)": {
+   "group": "AI应用与Agent核心",
+   "jds": 48,
+   "companies": 46,
+   "share": 11.2,
+   "delta": -0.4,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "工作流编排 (Workflow)": {
+   "group": "AI应用与Agent核心",
+   "jds": 88,
+   "companies": 76,
+   "share": 20.6,
+   "delta": -0.9,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "Dify": {
+   "group": "AI应用与Agent核心",
+   "jds": 47,
+   "companies": 45,
+   "share": 11.0,
+   "delta": 0.6,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "Coze (扣子)": {
+   "group": "AI应用与Agent核心",
+   "jds": 22,
+   "companies": 21,
+   "share": 5.1,
+   "delta": -0.3,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "n8n / RPA": {
+   "group": "AI应用与Agent核心",
+   "jds": 15,
+   "companies": 14,
+   "share": 3.5,
+   "delta": 0.5,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "飞书多维表格 / 低代码": {
+   "group": "AI应用与Agent核心",
+   "jds": 21,
+   "companies": 18,
+   "share": 4.9,
+   "delta": 0.1,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "LangChain / LangGraph / LlamaIndex": {
+   "group": "AI应用与Agent核心",
+   "jds": 81,
+   "companies": 70,
+   "share": 18.9,
+   "delta": 0.1,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "Function Calling / Tool Use": {
+   "group": "AI应用与Agent核心",
+   "jds": 71,
+   "companies": 65,
+   "share": 16.6,
+   "delta": -0.1,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "MCP 协议": {
+   "group": "AI应用与Agent核心",
+   "jds": 31,
+   "companies": 28,
+   "share": 7.2,
+   "delta": 0.9,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "AI Eval / 评测 / Bad Case": {
+   "group": "AI应用与Agent核心",
+   "jds": 64,
+   "companies": 60,
+   "share": 15.0,
+   "delta": -1.1,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "Linux / Ubuntu": {
+   "group": "工程化与交付",
+   "jds": 71,
+   "companies": 60,
+   "share": 16.6,
+   "delta": 2.3,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "Docker / 容器部署": {
+   "group": "工程化与交付",
+   "jds": 52,
+   "companies": 47,
+   "share": 12.1,
+   "delta": 1.7,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "Kubernetes (K8s)": {
+   "group": "工程化与交付",
+   "jds": 16,
+   "companies": 16,
+   "share": 3.7,
+   "delta": -0.2,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "测试 / 单元测试 / 自动化测试": {
+   "group": "工程化与交付",
+   "jds": 149,
+   "companies": 136,
+   "share": 34.8,
+   "delta": 1.4,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "部署上线 / 私有化交付": {
+   "group": "工程化与交付",
+   "jds": 124,
+   "companies": 113,
+   "share": 29.0,
+   "delta": 1.8,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "异常处理 / 日志 / 监控": {
+   "group": "工程化与交付",
+   "jds": 93,
+   "companies": 88,
+   "share": 21.7,
+   "delta": -0.1,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "需求沟通 / POC / 技术文档": {
+   "group": "工程化与交付",
+   "jds": 282,
+   "companies": 247,
+   "share": 65.9,
+   "delta": -1.9,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "技术支持 / 工单排查 / 客户成功": {
+   "group": "工程化与交付",
+   "jds": 132,
+   "companies": 105,
+   "share": 30.8,
+   "delta": 0.7,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "企业系统 (SaaS/ERP/CRM/WMS/MES)": {
+   "group": "工程化与交付",
+   "jds": 68,
+   "companies": 60,
+   "share": 15.9,
+   "delta": 1.0,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "英语读写 / 英文邮件": {
+   "group": "工程化与交付",
+   "jds": 61,
+   "companies": 61,
+   "share": 14.3,
+   "delta": 1.8,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "Cursor": {
+   "group": "AI编程工具与进阶",
+   "jds": 19,
+   "companies": 16,
+   "share": 4.4,
+   "delta": -0.4,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "Claude Code / Codex / Vibe Coding": {
+   "group": "AI编程工具与进阶",
+   "jds": 33,
+   "companies": 30,
+   "share": 7.7,
+   "delta": -0.7,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "微调 (LoRA / SFT)": {
+   "group": "AI编程工具与进阶",
+   "jds": 42,
+   "companies": 36,
+   "share": 9.8,
+   "delta": -0.1,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  },
+  "PyTorch": {
+   "group": "AI编程工具与进阶",
+   "jds": 17,
+   "companies": 16,
+   "share": 4.0,
+   "delta": -0.2,
+   "meets": true,
+   "confirmed": true,
+   "shift_confirmed": false
+  }
+ },
+ "emerging": {
+  "spring": {
+   "jds": 17,
+   "companies": 16,
+   "meets": true,
+   "confirmed": true
+  },
+  "engineering": {
+   "jds": 15,
+   "companies": 15,
+   "meets": true,
+   "confirmed": true
+  },
+  "oracle": {
+   "jds": 13,
+   "companies": 12,
+   "meets": true,
+   "confirmed": true
+  },
+  "skill": {
+   "jds": 12,
+   "companies": 11,
+   "meets": true,
+   "confirmed": true
+  },
+  "vllm": {
+   "jds": 12,
+   "companies": 12,
+   "meets": true,
+   "confirmed": true
+  },
+  "mybatis": {
+   "jds": 11,
+   "companies": 10,
+   "meets": true,
+   "confirmed": true
+  },
+  "server": {
+   "jds": 11,
+   "companies": 9,
+   "meets": true,
+   "confirmed": true
+  },
+  "web": {
+   "jds": 9,
+   "companies": 7,
+   "meets": true,
+   "confirmed": true
+  },
+  "jmeter": {
+   "jds": 9,
+   "companies": 7,
+   "meets": true,
+   "confirmed": true
+  },
+  "oa": {
+   "jds": 9,
+   "companies": 9,
+   "meets": true,
+   "confirmed": true
+  },
+  "c/c": {
+   "jds": 8,
+   "companies": 6,
+   "meets": true,
+   "confirmed": false
+  },
+  "plc": {
+   "jds": 8,
+   "companies": 8,
+   "meets": true,
+   "confirmed": true
+  },
+  "boot": {
+   "jds": 7,
+   "companies": 7,
+   "meets": true,
+   "confirmed": true
+  },
+  "mongodb": {
+   "jds": 7,
+   "companies": 7,
+   "meets": true,
+   "confirmed": false
+  },
+  "autogen": {
+   "jds": 7,
+   "companies": 7,
+   "meets": true,
+   "confirmed": true
+  },
+  "token": {
+   "jds": 7,
+   "companies": 7,
+   "meets": true,
+   "confirmed": true
+  },
+  "abb": {
+   "jds": 7,
+   "companies": 7,
+   "meets": true,
+   "confirmed": true
+  },
+  "ip": {
+   "jds": 7,
+   "companies": 7,
+   "meets": true,
+   "confirmed": true
+  },
+  "skills": {
+   "jds": 6,
+   "companies": 6,
+   "meets": true,
+   "confirmed": true
+  },
+  "ocr": {
+   "jds": 6,
+   "companies": 6,
+   "meets": true,
+   "confirmed": true
+  },
+  "harness": {
+   "jds": 6,
+   "companies": 5,
+   "meets": true,
+   "confirmed": true
+  },
+  "bug": {
+   "jds": 6,
+   "companies": 6,
+   "meets": true,
+   "confirmed": false
+  },
+  "dns": {
+   "jds": 6,
+   "companies": 6,
+   "meets": true,
+   "confirmed": false
+  },
+  "github": {
+   "jds": 5,
+   "companies": 5,
+   "meets": true,
+   "confirmed": false
+  },
+  "ci/cd": {
+   "jds": 5,
+   "companies": 5,
+   "meets": true,
+   "confirmed": true
+  },
+  "jira": {
+   "jds": 5,
+   "companies": 3,
+   "meets": true,
+   "confirmed": false
+  },
+  "springcloud": {
+   "jds": 5,
+   "companies": 4,
+   "meets": true,
+   "confirmed": false
+  },
+  "pandas": {
+   "jds": 5,
+   "companies": 5,
+   "meets": true,
+   "confirmed": false
+  },
+  "ci": {
+   "jds": 5,
+   "companies": 5,
+   "meets": true,
+   "confirmed": false
+  },
+  "nginx": {
+   "jds": 5,
+   "companies": 5,
+   "meets": true,
+   "confirmed": false
+  },
+  "workbuddy": {
+   "jds": 5,
+   "companies": 5,
+   "meets": true,
+   "confirmed": true
+  },
+  "memory": {
+   "jds": 5,
+   "companies": 3,
+   "meets": true,
+   "confirmed": true
+  },
+  "shell": {
+   "jds": 5,
+   "companies": 5,
+   "meets": true,
+   "confirmed": false
+  },
+  "llamalndex": {
+   "jds": 5,
+   "companies": 3,
+   "meets": true,
+   "confirmed": true
+  },
+  "wi-fi": {
+   "jds": 5,
+   "companies": 5,
+   "meets": true,
+   "confirmed": true
+  },
+  "tcp/ip": {
+   "jds": 5,
+   "companies": 5,
+   "meets": true,
+   "confirmed": false
+  },
+  "sqlserver": {
+   "jds": 4,
+   "companies": 4,
+   "meets": false,
+   "confirmed": false
+  },
+  "selenium": {
+   "jds": 4,
+   "companies": 4,
+   "meets": false,
+   "confirmed": false
+  },
+  "numpy": {
+   "jds": 4,
+   "companies": 4,
+   "meets": false,
+   "confirmed": false
+  },
+  "opencv": {
+   "jds": 4,
+   "companies": 4,
+   "meets": false,
+   "confirmed": false
+  },
+  "tensorflow": {
+   "jds": 4,
+   "companies": 4,
+   "meets": false,
+   "confirmed": false
+  },
+  "appium": {
+   "jds": 4,
+   "companies": 4,
+   "meets": false,
+   "confirmed": false
+  },
+  "gitlab": {
+   "jds": 4,
+   "companies": 4,
+   "meets": false,
+   "confirmed": false
+  },
+  "dumate": {
+   "jds": 4,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "tob": {
+   "jds": 4,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "bom": {
+   "jds": 4,
+   "companies": 4,
+   "meets": false,
+   "confirmed": false
+  },
+  "vpn": {
+   "jds": 4,
+   "companies": 4,
+   "meets": false,
+   "confirmed": false
+  },
+  "fanuc": {
+   "jds": 4,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "loop": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "agentic": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "reranker": {
+   "jds": 3,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "fae": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "aily": {
+   "jds": 3,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "sse": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "deepspeed": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "vue3": {
+   "jds": 3,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "cloud": {
+   "jds": 3,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "sglang": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "bi": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "rabbitmq": {
+   "jds": 3,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "celery": {
+   "jds": 3,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "next.js": {
+   "jds": 3,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "job": {
+   "jds": 3,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "mcn": {
+   "jds": 3,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "mq": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "gpu": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "engineer": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "ollama": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "ros": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "cot": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "chain": {
+   "jds": 3,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "review": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "sdk": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "lims": {
+   "jds": 3,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "xml": {
+   "jds": 3,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "elasticsearch": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "jenkins": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "checking": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "network": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "cables": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "reconnecting": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "press": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "space": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "play": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "router": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "modem": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "try": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "plm": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "mqtt": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "cet-4": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "springboot": {
+   "jds": 3,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "cost": {
+   "jds": 3,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "management": {
+   "jds": 3,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "ros/ros2": {
+   "jds": 3,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "dhcp": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "incoterms": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "solidworks": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "listing": {
+   "jds": 3,
+   "companies": 3,
+   "meets": false,
+   "confirmed": false
+  },
+  "ozon": {
+   "jds": 3,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "curl": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "apifox": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "tensorrt": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "jvm": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "es": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "compose": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "npu": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "fastgpt": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "nosql": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "power": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "kol": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "xxl": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "bitable": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "supervisor": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "bullmq": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "tiktok/ins/youtube": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "hitl": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "checkpointer": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "controlnet": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "requests": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "plan": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "pytest": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "crewai": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "aws": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "diffusion": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "runway": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "stable": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "playwright/selenium": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "agents": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "sds": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "query": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "webhook": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "vlm": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "rbac": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "streamlit": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "context": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "sku": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "transformers": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "plan-and-execute": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "modbus": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "transformer": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "palantir": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "scpi": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "axure": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "jd": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "opc": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "work": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "system": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "scrm": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "cet-6": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "runtime": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "profinet": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "call": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "bm25": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "pdm": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "xmind": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "kafka": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "forward": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "agv": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "data": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "ad": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "spi": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "i2c": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "unix": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "faster": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "r-cnn": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "yolo": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "can": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "wifi": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "io": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "asr": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "ua": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "pi": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "vlan": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "tiktok": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "temu": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "material": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "test": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "requirements": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "control": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "customer": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "communicate": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "negotiation": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "development": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "regularly": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "support": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "home": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "after-sales": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "product": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "international": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "order": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "responsible": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "cycle": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "track": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "follow-up": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "supplier": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "textile": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "sourcing": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "quality": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "timely": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "supply": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "key": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "market": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "time": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "pda": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "acl": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "ebay": {
+   "jds": 2,
+   "companies": 1,
+   "meets": false,
+   "confirmed": false
+  },
+  "kuka": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  },
+  "rlhf": {
+   "jds": 2,
+   "companies": 2,
+   "meets": false,
+   "confirmed": false
+  }
+ }
+}
