@@ -1,14 +1,14 @@
 {
-  "last_review_date": "2026-11-30",
-  "last_run_id": 25,
-  "last_run_at": "2026-11-30T10:31:21",
+  "last_review_date": "2026-12-03",
+  "last_run_id": 28,
+  "last_run_at": "2026-12-03T12:39:20",
   "counts": {
-    "total": 2852,
-    "ab": 1554,
-    "ab_jds": 335,
-    "ab_jds_zhilian": 321,
+    "total": 3736,
+    "ab": 2011,
+    "ab_jds": 428,
+    "ab_jds_zhilian": 414,
     "ab_jds_boss": 14,
-    "c": 46,
-    "d": 1252
+    "c": 64,
+    "d": 1661
   }
 }
